@@ -12,8 +12,8 @@ API REST para tienda de productos con carrito de compras. Construida con Node.js
 1. Clonar el repositorio
 
 ```bash
-git clone <url-del-repositorio>
-cd backend
+git clone https://github.com/axd3r/reto-avatar-backend.git
+cd reto-avatar-backend
 ```
 
 2. Instalar dependencias
